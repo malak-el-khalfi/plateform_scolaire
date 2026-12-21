@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Créer un compte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Créer un compte</h1>
+
+      <label for="first-name">Prénom</label>
+      <input type="text" id="first-name" autocomplete="given-name">
+
+      <label for="last-name">Nom</label>
+      <input type="text" id="last-name" autocomplete="family-name">
+
+      <label for="apogee">Code Apogée</label>
+      <input type="text" id="apogee" inputmode="numeric">
+
+      <label for="school">École</label>
+      <input type="text" id="school" autocomplete="organization">
+
+      <label for="program">Filière</label>
+      <input type="text" id="program">
+
+      <label for="level">Niveau scolaire</label>
+      <input type="text" id="level" placeholder="Ex. S1, S2, L1">
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email">
+
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password">
+
+      <p class="error" id="error"></p>
+      <button onclick="register()">Créer mon compte</button>
+
+      <p>Déjà un compte ? <a href="index.html">Se connecter</a></p>
+    </div>
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
