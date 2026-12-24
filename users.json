@@ -9,4 +9,15 @@
     "email": "mimokiko@gmail.com",
     "password": "mimo"
   }
+  {
+  "firstName": "Professeur",
+  "lastName": "Test",
+  "apogee": "",
+  "school": "FSBM",
+  "program": "",
+  "level": "",
+  "email": "professeur@test.com",
+  "password": "prof123",
+  "role": "teacher"
+}
 ]
