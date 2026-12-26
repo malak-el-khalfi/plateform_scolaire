@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "tache 1",
+    "description": "test 1",
+    "deadline": "2027-01-04",
+    "studentApogee": "06090804",
+    "studentName": "mimo kiko",
+    "teacher": "professeur@test.com",
+    "createdBy": "professeur@test.com",
+    "done": false,
+    "status": "In Progress"
+  },
+  {
+    "id": 2,
+    "title": "tache 2",
+    "description": "test 2",
+    "deadline": "0004-05-04",
+    "studentApogee": "2232323",
+    "studentName": "Ismail EL MAZOUZY",
+    "teacher": "Administration",
+    "createdBy": "ismailelmazouzy6@gmail.com",
+    "done": false,
+    "status": "To Do"
+  },
+  {
+    "id": 3,
+    "title": "test admin",
+    "description": "test",
+    "deadline": "2026-12-31",
+    "studentApogee": "2232323",
+    "studentName": "Ismail EL MAZOUZY",
+    "teacher": "professeur@test.com",
+    "createdBy": "admin@agile.com",
+    "createdAt": "2026-12-26T14:07:47.547267+00:00",
+    "status": "Done",
+    "done": true
+  }
+]

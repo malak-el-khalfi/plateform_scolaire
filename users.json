@@ -10,14 +10,36 @@
     "password": "mimo"
   },
   {
-  "firstName": "Professeur",
-  "lastName": "Test",
-  "apogee": "",
-  "school": "FSBM",
-  "program": "",
-  "level": "",
-  "email": "professeur@test.com",
-  "password": "prof123",
-  "role": "teacher"
-}
+    "firstName": "Professeur",
+    "lastName": "Test",
+    "apogee": "",
+    "school": "FSBM",
+    "program": "",
+    "level": "",
+    "email": "professeur@test.com",
+    "password": "scrypt:32768:8:1$PO6PYvrdmbclLjwz$2fefc2f1fff933c94a019fdc9b2657f9b66318794cb92967dfaca4d2ff38164c3024c9eba2a1d16110d08b744722ec9ab0755bd41961279ae8cbd49c172d3f1c",
+    "role": "teacher"
+  },
+  {
+    "firstName": "Ismail",
+    "lastName": "EL MAZOUZY",
+    "apogee": "2232323",
+    "school": "smilex.shop",
+    "program": "mip",
+    "level": "s3",
+    "email": "ismailelmazouzy6@gmail.com",
+    "password": "scrypt:32768:8:1$7eN0ZCqRfefPdFuQ$39b8d77f13fbe87aef08841edb3bf07bba692d354a0cae2ae60e8d75cd4931189ffe61bf82c3bc4f5fd945e4cc8de07bc748ed2515f7f015b7144eec121641bc",
+    "role": "student"
+  },
+  {
+    "firstName": "Administrateur",
+    "lastName": "Plateforme",
+    "apogee": "",
+    "school": "",
+    "program": "",
+    "level": "",
+    "email": "admin@agile.com",
+    "password": "scrypt:32768:8:1$UsjWRWNAwZakrU4w$46daa201149419f1bf2996ce516e6dfecb2bb5fe722d56db6524a14d57f5eb0786b09a1edcc0f120e9b453a393732feb33baef256c0d0c66e7d6ae5c1e520bd7",
+    "role": "admin"
+  }
 ]

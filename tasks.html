@@ -7,34 +7,91 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="tasks-page">
+
   <main class="tasks-container">
+
     <header class="profile-header">
-      <div class="profile-identity"><span class="avatar" id="avatar">J</span><strong id="greeting">Bonjour</strong></div>
-      <button class="logout" onclick="logout()">Se déconnecter</button>
+      <div class="profile-identity">
+        <span class="avatar" id="avatar">J</span>
+        <strong id="greeting">Bonjour</strong>
+      </div>
+
+      <button class="logout" onclick="logout()">
+        Se déconnecter
+      </button>
+
       <div class="profile-email" id="user-email"></div>
     </header>
 
     <section class="task-card add-card">
+
       <h1>Ajouter une tâche</h1>
+
       <div class="task-form-grid">
-        <div><label for="title">Titre *</label><input type="text" id="title" placeholder="Que faut-il faire ?"></div>
-        <div><label for="deadline">Date limite</label><input type="date" id="deadline"></div>
+
+        <div>
+          <label for="title">Titre *</label>
+          <input
+            type="text"
+            id="title"
+            placeholder="Que faut-il faire ?"
+          >
+        </div>
+
+        <div>
+          <label for="deadline">Date limite</label>
+          <input type="date" id="deadline" min="0001-01-01" max="9999-12-31">
+        </div>
+
       </div>
-      <label for="description">Description (facultative)</label>
+
+      <label for="description">
+        Description (facultative)
+      </label>
+
       <textarea id="description" rows="3"></textarea>
-      <div class="form-footer"><p class="error" id="error"></p><button class="add-button" onclick="addTask()">Ajouter</button></div>
+
+      <div class="form-footer">
+        <p class="error" id="error"></p>
+
+        <button class="add-button" onclick="addTask()">
+          Ajouter
+        </button>
+      </div>
+
     </section>
 
     <section class="task-card list-card">
-      <div class="list-heading"><h2>Mes tâches</h2><span id="remaining-count"></span></div>
-      <nav class="filters" aria-label="Filtrer les tâches">
-        <button class="filter active" data-filter="all" onclick="setFilter('all', this)">Toutes</button>
-        <button class="filter" data-filter="todo" onclick="setFilter('todo', this)">À faire</button>
-        <button class="filter" data-filter="done" onclick="setFilter('done', this)">Terminées</button>
-      </nav>
+
+      <div class="list-heading">
+        <h2>Mes tâches</h2>
+        <span id="remaining-count"></span>
+      </div>
+
+     
+<nav class="filters" aria-label="Filtrer les tâches">
+  <button class="filter active"
+    onclick="setFilter('all', this)">Toutes</button>
+
+  <button class="filter"
+    onclick="setFilter('todo', this)">To Do</button>
+
+  <button class="filter"
+    onclick="setFilter('inprogress', this)">In Progress</button>
+
+  <button class="filter"
+    onclick="setFilter('done', this)">Done</button>
+</nav>
+
       <div id="task-list"></div>
+
     </section>
+
   </main>
-  <script src="storage.js"></script><script src="auth.js"></script><script src="tasks.js"></script>
+
+  <script src="storage.js"></script>
+  <script src="auth.js"></script>
+  <script src="tasks.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,5 @@
+/users.json
+/tasks.json
+/.env
+__pycache__/
+*.py[cod]
