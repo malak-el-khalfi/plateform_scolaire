@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -8,13 +7,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="tasks-page">
+
   <main class="tasks-container">
+
     <header class="profile-header">
       <div class="profile-identity">
         <span class="avatar" id="avatar">P</span>
         <strong id="greeting">Espace professeur</strong>
       </div>
-      <button class="logout" onclick="logout()">Se déconnecter</button>
+
+      <button class="logout" onclick="logout()">
+        Se déconnecter
+      </button>
+
       <div class="profile-email" id="user-email"></div>
     </header>
 
@@ -22,13 +27,21 @@
       <h1>Créer une tâche</h1>
 
       <label for="title">Titre *</label>
-      <input id="title" type="text" placeholder="Titre de la tâche">
+      <input
+        id="title"
+        type="text"
+        placeholder="Titre de la tâche"
+      >
 
       <label for="description">Description</label>
-      <textarea id="description" rows="3" placeholder="Description"></textarea>
+      <textarea
+        id="description"
+        rows="3"
+        placeholder="Description"
+      ></textarea>
 
       <label for="deadline">Date limite</label>
-      <input id="deadline" type="date">
+      <input id="deadline" type="date" min="0001-01-01" max="9999-12-31">
 
       <label for="student">Affecter à un étudiant *</label>
       <select id="student">
@@ -36,19 +49,37 @@
       </select>
 
       <p id="message" class="error"></p>
-      <button class="add-button" id="save-button" onclick="saveTask()">Créer la tâche</button>
-      <button onclick="cancelEdit()" id="cancel-button" style="display:none">Annuler la modification</button>
+
+      <button
+        class="add-button"
+        id="save-button"
+        onclick="saveTask()"
+      >
+        Créer la tâche
+      </button>
+
+      <button
+        id="cancel-button"
+        onclick="cancelEdit()"
+        style="display:none"
+      >
+        Annuler la modification
+      </button>
     </section>
 
     <section class="task-card">
       <h2>Suivi des tâches et progression</h2>
+
       <p id="stats"></p>
+
       <div id="teacher-tasks"></div>
     </section>
+
   </main>
 
   <script src="storage.js"></script>
   <script src="auth.js"></script>
   <script src="professor.js"></script>
+
 </body>
 </html>

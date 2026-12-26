@@ -97,6 +97,55 @@ a { color: var(--accent); }
   font-size: 12px;
 }
 
+#message.success {
+    color: #198754;
+}
+
+#message.error {
+    color: #dc3545;
+}
+
+
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.status-select {
+  min-width: 125px;
+  padding: 7px 12px;
+  border: 1px solid #d5d8df;
+  border-radius: 7px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+}
+
+.status-select:focus {
+  border-color: #6c3be8;
+}
+
+.status-to-do {
+  background: #f1f2f4;
+  color: #44546f;
+}
+
+.status-in-progress {
+  background: #e9f2ff;
+  color: #1868db;
+}
+
+.status-done {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+
 /* Layout of the signed-in task dashboard */
 .tasks-page { min-height: 100vh; background: #f7f5ff; color: #211d35; font-family: Arial, sans-serif; }
 .tasks-container { width: min(720px, calc(100% - 40px)); margin: 40px auto; }
@@ -128,6 +177,31 @@ a { color: var(--accent); }
 .task-copy h3 { margin: 0; font-size: 16px; }
 .task-copy p { margin: 5px 0 0; color: #77718d; font-size: 14px; }
 .task-row.completed .task-copy h3 { color: #77718d; text-decoration: line-through; }
+.task-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+  height: 48px;
+}
+.task-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+}
+.task-action-buttons button {
+  min-width: 95px;
+  height: 48px;
+  margin: 0;
+  box-sizing: border-box;
+}
+.task-actions .status-select {
+  height: 48px;
+  margin: 0;
+  box-sizing: border-box;
+}
 .task-badge { flex: none; padding: 5px 12px; border-radius: 20px; background: #eee8ff; color: #7138e8; font-size: 13px; }
 .task-badge.overdue { background: #ffe2e2; color: #bf2020; }
 .task-badge.today { background: #fff1c7; color: #a34b00; }
